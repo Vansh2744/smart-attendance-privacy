@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy Policy — Smart Attendance System</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: #F8FAFC;
+      color: #0F172A;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0F172A;
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      color: #38BDF8;
+      font-size: 26px;
+      margin-bottom: 6px;
+    }
+
+    header p {
+      color: #94A3B8;
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 40px auto;
+      padding: 0 24px 60px;
+    }
+
+    .last-updated {
+      background: #EFF6FF;
+      border-left: 4px solid #0284C7;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #1E40AF;
+      margin-bottom: 36px;
+    }
+
+    section {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 20px;
+    }
+
+    section h2 {
+      font-size: 17px;
+      color: #0F172A;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    section h2 .icon {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      background: #EFF6FF;
+    }
+
+    section p {
+      color: #475569;
+      font-size: 14.5px;
+      margin-bottom: 10px;
+    }
+
+    section ul {
+      padding-left: 20px;
+      color: #475569;
+      font-size: 14.5px;
+    }
+
+    section ul li {
+      margin-bottom: 8px;
+    }
+
+    .highlight {
+      background: #F0FDF4;
+      border: 1px solid #BBF7D0;
+      border-radius: 8px;
+      padding: 14px 18px;
+      color: #15803D;
+      font-size: 13.5px;
+      margin-top: 12px;
+    }
+
+    .contact-box {
+      background: #0F172A;
+      border-radius: 12px;
+      padding: 28px;
+      text-align: center;
+      margin-top: 32px;
+    }
+
+    .contact-box h3 {
+      color: #F1F5F9;
+      margin-bottom: 8px;
+      font-size: 16px;
+    }
+
+    .contact-box a {
+      color: #38BDF8;
+      text-decoration: none;
+      font-size: 15px;
+    }
+
+    .contact-box p {
+      color: #64748B;
+      font-size: 13px;
+      margin-top: 8px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: #94A3B8;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>📋 Privacy Policy</h1>
+    <p>Smart Attendance System</p>
+  </header>
+
+  <div class="container">
+
+    <div class="last-updated">
+      📅 Last Updated: April 20, 2025 &nbsp;|&nbsp; Effective Date: April 20, 2025
+    </div>
+
+    <!-- Introduction -->
+    <section>
+      <h2><span class="icon">👋</span> Introduction</h2>
+      <p>
+        Welcome to <strong>Smart Attendance System</strong>. This Privacy Policy explains how we
+        collect, use, store, and protect your personal information when you use our Android application.
+      </p>
+      <p>
+        By using the Smart Attendance System app, you agree to the collection and use of information
+        as described in this policy. If you do not agree, please do not use the application.
+      </p>
+    </section>
+
+    <!-- Information We Collect -->
+    <section>
+      <h2><span class="icon">📦</span> Information We Collect</h2>
+      <p>We collect the following information when you register and use the app:</p>
+      <ul>
+        <li><strong>Full Name</strong> — used to personalize your dashboard and notifications</li>
+        <li><strong>Email Address</strong> — used for account creation, login, OTP verification, and quiz notifications</li>
+        <li><strong>Password</strong> — stored securely as a bcrypt hash. We never store your plain text password</li>
+        <li><strong>Role</strong> — whether you are a student or teacher, used to provide the correct features</li>
+        <li><strong>Quiz Answers & Scores</strong> — used to calculate attendance and generate AI feedback</li>
+        <li><strong>Attendance Records</strong> — subject-wise and overall attendance percentages</li>
+        <li><strong>Device Session Token</strong> — a JWT token stored on your device for automatic login</li>
+      </ul>
+    </section>
+
+    <!-- How We Use Your Information -->
+    <section>
+      <h2><span class="icon">⚙️</span> How We Use Your Information</h2>
+      <p>Your information is used exclusively for the following purposes:</p>
+      <ul>
+        <li>Creating and managing your account securely</li>
+        <li>Calculating your attendance based on quiz performance</li>
+        <li>Sending quiz notifications and OTP emails to your email address</li>
+        <li>Generating personalized AI feedback on your weak topics</li>
+        <li>Displaying attendance reports to teachers for enrolled students</li>
+        <li>Identifying at-risk students whose attendance falls below 75%</li>
+        <li>Resetting your password securely via OTP verification</li>
+      </ul>
+      <div class="highlight">
+        ✅ We do NOT use your data for advertising, marketing, or any commercial purpose.
+      </div>
+    </section>
+
+    <!-- Data Storage & Security -->
+    <section>
+      <h2><span class="icon">🔒</span> Data Storage &amp; Security</h2>
+      <p>We take data security seriously. Here is how your data is protected:</p>
+      <ul>
+        <li><strong>Passwords</strong> are hashed using bcrypt before being stored. We cannot see your password.</li>
+        <li><strong>Authentication</strong> uses JWT tokens that expire automatically after 1 hour.</li>
+        <li><strong>Database</strong> is hosted on a secure PostgreSQL server with SSL encryption.</li>
+        <li><strong>API communication</strong> uses HTTPS to encrypt all data in transit.</li>
+        <li><strong>OTP codes</strong> expire after 10 minutes and are marked used after verification.</li>
+        <li><strong>Session tokens</strong> are stored locally on your device in Android SharedPreferences.</li>
+      </ul>
+    </section>
+
+    <!-- Data Sharing -->
+    <section>
+      <h2><span class="icon">🤝</span> Data Sharing</h2>
+      <p>
+        We do <strong>not sell, rent, or trade</strong> your personal information to any third party.
+        Your data is only shared in the following limited cases:
+      </p>
+      <ul>
+        <li>
+          <strong>Within the institution:</strong> A teacher can see the names, attendance percentages,
+          and quiz scores of students enrolled in their subject only.
+        </li>
+        <li>
+          <strong>AI processing:</strong> Quiz questions and your incorrect answers are sent to
+          Groq's AI API solely to generate personalized feedback. No personally identifiable
+          information is sent to the AI.
+        </li>
+        <li>
+          <strong>Email delivery:</strong> Your email address is used with Gmail SMTP to send
+          OTP and quiz notification emails.
+        </li>
+      </ul>
+      <div class="highlight">
+        ✅ We never share your data with advertisers, data brokers, or any unrelated third parties.
+      </div>
+    </section>
+
+    <!-- Children's Privacy -->
+    <section>
+      <h2><span class="icon">👶</span> Children's Privacy</h2>
+      <p>
+        Smart Attendance System is intended for use by college and university students who are
+        typically 17 years of age or older. We do not knowingly collect personal information from
+        children under the age of 13.
+      </p>
+      <p>
+        If you believe a child under 13 has provided us with personal information, please contact
+        us immediately and we will delete that information.
+      </p>
+    </section>
+
+    <!-- Your Rights -->
+    <section>
+      <h2><span class="icon">✋</span> Your Rights</h2>
+      <p>You have the following rights regarding your personal data:</p>
+      <ul>
+        <li><strong>Access:</strong> You can view your attendance and quiz history inside the app</li>
+        <li><strong>Correction:</strong> You can update your account information</li>
+        <li><strong>Deletion:</strong> You can request deletion of your account and all associated data by contacting us</li>
+        <li><strong>Password Reset:</strong> You can reset your password anytime using the OTP-based forgot password feature</li>
+      </ul>
+    </section>
+
+    <!-- Permissions -->
+    <section>
+      <h2><span class="icon">📱</span> App Permissions</h2>
+      <p>Our app requests the following Android permissions:</p>
+      <ul>
+        <li><strong>INTERNET</strong> — required to communicate with our backend server</li>
+        <li><strong>POST_NOTIFICATIONS</strong> — optional, used to show local quiz attempt result notifications on Android 13 and above</li>
+      </ul>
+      <p>We do not request access to your camera, microphone, contacts, location, or any other sensitive permission.</p>
+    </section>
+
+    <!-- Changes to Policy -->
+    <section>
+      <h2><span class="icon">🔄</span> Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be reflected on
+        this page with an updated effective date. We encourage you to review this policy
+        periodically.
+      </p>
+      <p>
+        Continued use of the app after changes are posted constitutes your acceptance of the
+        updated policy.
+      </p>
+    </section>
+
+    <!-- Contact -->
+    <div class="contact-box">
+      <h3>Questions or Concerns?</h3>
+      <a href="mailto:vanshchoudhary2744@gmail.com">vanshchoudhary2744@gmail.com</a>
+      <p>We will respond to all privacy-related inquiries within 48 hours.</p>
+    </div>
+
+  </div>
+
+  <footer>
+    © 2025 Smart Attendance System. All rights reserved.
+  </footer>
+
+</body>
+</html>
